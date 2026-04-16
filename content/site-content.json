@@ -1,0 +1,511 @@
+{
+  "global": {
+    "whatsappNumber": "91XXXXXXXXXX",
+    "tagline": "Physician-led precision health. Not management. Reversal.",
+    "disclaimer": "All protocols are physician-supervised. Individual results vary. Nishkriti does not claim to cure any condition — we work toward documented reversal and remission under medical supervision.",
+    "siteName": "Nishkriti",
+    "siteDescription": "Nishkriti Human Optimization Institute — Physician-led precision health protocols for disease reversal, longevity, and human performance."
+  },
+  "home": {
+    "credentialBar": [
+      "MBBS Physician-Founded",
+      "Doctor-Reviewed Protocols",
+      "412 Biomarkers Tracked",
+      "Team of 8+ Specialists"
+    ],
+    "hero": {
+      "headline": ["Your doctor gave you", "a diagnosis.", "We give you", "a reversal protocol."],
+      "subheadline": "Physician-led precision health that tracks 412 biomarkers, coordinates 8+ specialists, and builds protocols that adapt every single day.",
+      "ctaText": "Book Your Deep Dive",
+      "ctaPrice": "₹2,999"
+    },
+    "stats": [
+      { "number": "412", "label": "Biomarkers Tracked" },
+      { "number": "8+", "label": "Specialist Network" },
+      { "number": "97%", "label": "Protocol Adherence" },
+      { "number": "14", "label": "Day First Results" }
+    ],
+    "biomarkerChips": [
+      { "label": "HbA1c", "value": "5.2%", "trend": "down" },
+      { "label": "TSH", "value": "2.1 mIU/L", "trend": "stable" },
+      { "label": "Vitamin D", "value": "48 ng/mL", "trend": "up" },
+      { "label": "hsCRP", "value": "0.8 mg/L", "trend": "down" },
+      { "label": "Cortisol", "value": "12.4 μg/dL", "trend": "stable" },
+      { "label": "Free T3", "value": "3.2 pg/mL", "trend": "up" }
+    ],
+    "marqueeItems": [
+      "Diabetes Reversal",
+      "Thyroid Optimization",
+      "PCOS Reversal",
+      "Autoimmune Suppression",
+      "Biological Age Reversal",
+      "Hormonal Optimization",
+      "Inflammation Control",
+      "Drug-Free Living",
+      "Weight Recalibration",
+      "Longevity Protocols"
+    ],
+    "trustIcons": [
+      "Physician-Founded",
+      "Evidence-Based",
+      "412 Biomarkers",
+      "Weekly Recalibration",
+      "Specialist Network"
+    ],
+    "theGap": {
+      "left": {
+        "number": "1",
+        "label": "Doctor",
+        "description": "Your GP sees you for 8 minutes. Runs 12 tests. Gives you a pill. Asks you to come back in 3 months."
+      },
+      "right": {
+        "number": "8+",
+        "label": "Specialists",
+        "description": "Nishkriti coordinates endocrinologists, immunologists, nutritionists, and more — adapting your protocol every week based on real data."
+      }
+    },
+    "marketScale": [
+      { "number": "77M", "label": "Indians with diabetes" },
+      { "number": "46M", "label": "With thyroid disorders" },
+      { "number": "200M", "label": "With metabolic syndrome" },
+      { "number": "0", "label": "Platforms reversing them" }
+    ],
+    "protocolSteps": [
+      { "step": 1, "title": "Deep Dive", "description": "412-biomarker diagnostic. Your complete metabolic picture." },
+      { "step": 2, "title": "Map", "description": "Your physician builds a personalized reversal protocol." },
+      { "step": 3, "title": "Team", "description": "We assemble your specialist collective." },
+      { "step": 4, "title": "Protocol", "description": "Nutrition, supplementation, movement, sleep — all calibrated." },
+      { "step": 5, "title": "Track", "description": "Weekly biomarker monitoring and protocol adjustment." },
+      { "step": 6, "title": "Adapt", "description": "Your protocol evolves as your body responds." },
+      { "step": 7, "title": "Reverse", "description": "Documented reversal. Fewer drugs. Better numbers." }
+    ],
+    "archetypes": [
+      {
+        "id": "metabolic",
+        "title": "The Metabolic Patient",
+        "tagline": "Diabetes, obesity, insulin resistance",
+        "description": "You were told to manage it. We build protocols to reverse it.",
+        "conditions": ["Type 2 Diabetes", "Insulin Resistance", "Metabolic Syndrome", "Obesity"]
+      },
+      {
+        "id": "hormonal",
+        "title": "The Hormonal Patient",
+        "tagline": "Thyroid, PCOS, fertility",
+        "description": "Your hormones aren't broken. They're miscalibrated. We recalibrate.",
+        "conditions": ["Hypothyroidism", "PCOS", "Hormonal Imbalance", "Fertility Optimization"]
+      },
+      {
+        "id": "autoimmune",
+        "title": "The Autoimmune Patient",
+        "tagline": "RA, lupus, autoimmune flares",
+        "description": "Your body is fighting itself. We teach it to stop.",
+        "conditions": ["Rheumatoid Arthritis", "Lupus", "Autoimmune Thyroiditis", "Psoriasis"]
+      },
+      {
+        "id": "longevity",
+        "title": "The Longevity Patient",
+        "tagline": "Biological age, peptides, optimization",
+        "description": "You don't want to manage aging. You want to reverse it.",
+        "conditions": ["Biological Age Reversal", "Peptide Protocols", "Hormonal Optimization", "Longevity"]
+      }
+    ],
+    "collective": {
+      "centre": "Dr. Nishit",
+      "specialists": [
+        "Endocrinologist",
+        "Immunologist",
+        "Nutritionist",
+        "Cardiologist",
+        "Dermatologist",
+        "Gynecologist",
+        "Rheumatologist",
+        "Psychiatrist"
+      ]
+    },
+    "instagramPosts": [
+      {
+        "type": "reel",
+        "title": "Why your HbA1c is lying to you",
+        "category": "Metabolic"
+      },
+      {
+        "type": "carousel",
+        "title": "5 biomarkers your GP never checks",
+        "category": "Diagnostics"
+      },
+      {
+        "type": "reel",
+        "title": "The thyroid test that changes everything",
+        "category": "Hormonal"
+      }
+    ],
+    "finalCta": {
+      "headline": "Stop managing. Start reversing.",
+      "subheadline": "Book your Deep Dive consultation. 412 biomarkers. One physician. One protocol built for your biology.",
+      "ctaText": "Book Deep Dive — ₹2,999"
+    }
+  },
+  "about": {
+    "founderName": "Dr. Nishit",
+    "founderCredentials": "MBBS",
+    "founderPhoto": "/images/founder.jpg",
+    "story": "After years of watching patients cycle through the same pills, the same management plans, and the same declining numbers — I built Nishkriti. Not to manage disease, but to reverse it. Every protocol we build is physician-supervised, biomarker-driven, and adapted weekly. This is what medicine should have been all along.",
+    "mission": "To build the most advanced physician-led precision health system in India — one that doesn't manage conditions but documents their reversal.",
+    "values": [
+      { "title": "Reversal Over Management", "description": "We don't accept 'lifelong medication' as the default. We work toward documented reversal." },
+      { "title": "Physician-Supervised", "description": "Every protocol is designed and reviewed by qualified physicians. No shortcuts." },
+      { "title": "Data-Driven", "description": "412 biomarkers. Weekly tracking. Protocols that adapt to your biology, not a template." },
+      { "title": "Transparent", "description": "You see every number. Every change. Every decision. Your health data belongs to you." }
+    ]
+  },
+  "services": {
+    "headline": "Precision health protocols for every condition",
+    "subheadline": "We don't treat symptoms. We reverse root causes — tracked across 412 biomarkers, coordinated across 8+ specialists, and adapted every week.",
+    "biomarkerCategories": [
+      { "name": "Metabolic Panel", "count": 68, "examples": ["HbA1c", "Fasting Insulin", "HOMA-IR", "Lipid Panel"] },
+      { "name": "Hormonal Panel", "count": 54, "examples": ["TSH", "Free T3/T4", "Testosterone", "Estradiol", "DHEA-S"] },
+      { "name": "Inflammatory Markers", "count": 42, "examples": ["hsCRP", "ESR", "IL-6", "TNF-alpha"] },
+      { "name": "Autoimmune Panel", "count": 38, "examples": ["ANA", "Anti-TPO", "RF Factor", "Anti-CCP"] },
+      { "name": "Nutritional Panel", "count": 56, "examples": ["Vitamin D", "B12", "Iron Studies", "Zinc", "Magnesium"] },
+      { "name": "Cardiac Panel", "count": 44, "examples": ["Lp(a)", "Apo-B", "Coronary Calcium", "BNP"] },
+      { "name": "Longevity Markers", "count": 62, "examples": ["Telomere Length", "IGF-1", "SHBG", "GlycanAge"] },
+      { "name": "Gut & Liver", "count": 48, "examples": ["Zonulin", "Calprotectin", "LFT Panel", "GGT"] }
+    ],
+    "conditions": [
+      "Type 2 Diabetes Reversal",
+      "Hypothyroidism Optimization",
+      "PCOS Reversal",
+      "Rheumatoid Arthritis Suppression",
+      "Metabolic Syndrome",
+      "Insulin Resistance",
+      "Autoimmune Thyroiditis",
+      "Obesity & Weight Recalibration",
+      "Hormonal Imbalance",
+      "Chronic Inflammation",
+      "Biological Age Reversal",
+      "Drug Reduction Protocols"
+    ]
+  },
+  "pricing": {
+    "deepDive": {
+      "name": "Deep Dive",
+      "price": "₹2,999",
+      "type": "one-time",
+      "description": "Your 412-biomarker diagnostic consultation. The entry point to precision health.",
+      "includes": [
+        "Complete metabolic assessment",
+        "412-biomarker analysis framework",
+        "Physician consultation (60 min)",
+        "Personalized protocol roadmap",
+        "Specialist team recommendation"
+      ]
+    },
+    "plans": [
+      {
+        "id": "reset",
+        "name": "Reset",
+        "outcome": "Single Condition Reversal",
+        "price": "₹7,999",
+        "period": "per month",
+        "annualPrice": "₹79,990/year",
+        "description": "A physician-backed protocol adapting to your body every day — built to reverse the condition, not manage it indefinitely.",
+        "features": [
+          "One condition focus",
+          "Monthly biomarker tracking",
+          "Physician-reviewed protocol",
+          "Nutrition & supplement plan",
+          "WhatsApp support"
+        ],
+        "conditions": ["Diabetes Reversal", "Thyroid Optimization", "BP Reduction", "Weight Loss"]
+      },
+      {
+        "id": "reverse",
+        "name": "Reverse",
+        "outcome": "Complex Condition Reversal",
+        "price": "₹14,999",
+        "period": "per month",
+        "annualPrice": "₹1,49,990/year",
+        "popular": true,
+        "description": "Your diagnosis is not permanent. We build a documented, physician-executed path to reduce — and where possible eliminate — every drug you are on.",
+        "features": [
+          "Multi-condition protocol",
+          "Fortnightly biomarker tracking",
+          "Specialist coordination (3+)",
+          "Lab coordination included",
+          "Drug reduction roadmap",
+          "Priority WhatsApp support"
+        ],
+        "conditions": ["RA Reversal", "PCOS Reversal", "Drug-Free Living", "Autoimmune Suppression"]
+      },
+      {
+        "id": "renew",
+        "name": "Renew",
+        "outcome": "Longevity & Optimization",
+        "price": "₹24,999",
+        "period": "per month",
+        "annualPrice": "₹2,49,990/year",
+        "description": "Not just healthier. Biologically younger. We track the clock and build protocols that turn it back.",
+        "features": [
+          "Full specialist collective access",
+          "Weekly biomarker monitoring",
+          "Peptide & longevity protocols",
+          "Hormonal optimization",
+          "Biological age tracking",
+          "Lab coordination included",
+          "Same-day physician access"
+        ],
+        "conditions": ["Biological Age Reversal", "Longevity", "Peptide Protocols", "Hormonal Optimization"]
+      },
+      {
+        "id": "bespoke",
+        "name": "Bespoke",
+        "outcome": "Personally Managed",
+        "price": "₹74,999",
+        "period": "per month",
+        "description": "No template. No tier. A protocol built entirely around you — recalibrated every week — by Dr. Nishit personally.",
+        "features": [
+          "Direct access to Dr. Nishit",
+          "Weekly protocol recalibration",
+          "Unlimited specialist consultations",
+          "Custom compound formulations",
+          "Concierge lab coordination",
+          "Family protocol option",
+          "24/7 physician access"
+        ],
+        "conditions": ["Custom Protocol", "No Template", "Weekly Recalibration"]
+      }
+    ]
+  },
+  "freeTools": {
+    "headline": "Free Health Calculators",
+    "subheadline": "Clinical-grade screening tools. No sign-up required. Built by physicians.",
+    "calculators": [
+      {
+        "slug": "metabolic-age",
+        "name": "Metabolic Age Calculator",
+        "description": "Estimate your biological age based on key metabolic markers.",
+        "icon": "clock"
+      },
+      {
+        "slug": "bmi-decoder",
+        "name": "BMI Decoder",
+        "description": "Beyond the number — what your BMI actually means for metabolic health.",
+        "icon": "scale"
+      },
+      {
+        "slug": "hormonal-screener",
+        "name": "Hormonal Screener",
+        "description": "Screen for thyroid, PCOS, and hormonal imbalance risk factors.",
+        "icon": "activity"
+      },
+      {
+        "slug": "glp1-screen",
+        "name": "GLP-1 Eligibility Screen",
+        "description": "Check if GLP-1 receptor agonist therapy may be appropriate for you.",
+        "icon": "pill"
+      },
+      {
+        "slug": "nishkriti-score",
+        "name": "Nishkriti Score",
+        "description": "Your composite health optimization score across 6 key domains.",
+        "icon": "target"
+      },
+      {
+        "slug": "inflammation-index",
+        "name": "Inflammation Index",
+        "description": "Estimate your systemic inflammation risk from lifestyle and lab markers.",
+        "icon": "flame"
+      }
+    ]
+  },
+  "blog": {
+    "articles": [
+      {
+        "slug": "hba1c-truth",
+        "title": "Your HbA1c Is Lying to You",
+        "category": "Metabolic",
+        "excerpt": "Why the gold standard diabetes marker misses half the picture — and what to test instead.",
+        "date": "2026-03-15",
+        "readTime": "8 min",
+        "content": "Most physicians rely on HbA1c as the definitive marker for diabetes management. But this single number tells you where you've been — not where you're going. At Nishkriti, we track fasting insulin, HOMA-IR, and postprandial glucose alongside HbA1c to build a complete metabolic picture.\n\nThe problem with HbA1c alone is that it represents a 90-day average. A patient can have dangerous glucose spikes masked by periods of hypoglycemia, and their HbA1c looks perfectly normal. This is why we advocate for continuous glucose monitoring as part of every metabolic protocol.\n\nWhat should you ask your physician to test? Fasting insulin (not just fasting glucose), HOMA-IR for insulin resistance quantification, and a proper lipid panel including Lp(a) and Apo-B. These markers together paint the real picture of metabolic health."
+      },
+      {
+        "slug": "thyroid-beyond-tsh",
+        "title": "The Thyroid Test That Changes Everything",
+        "category": "Hormonal",
+        "excerpt": "TSH alone is not enough. Here's what a complete thyroid panel looks like.",
+        "date": "2026-03-01",
+        "readTime": "6 min",
+        "content": "Your GP checks TSH. If it's in range, you're told you're fine. But TSH is a pituitary hormone — it tells you what your brain thinks about your thyroid, not what your thyroid is actually doing.\n\nA complete thyroid assessment requires Free T3, Free T4, Reverse T3, Anti-TPO antibodies, and Anti-Thyroglobulin antibodies. Without these, you're diagnosing with a blindfold on.\n\nAt Nishkriti, every thyroid patient gets the full panel. We've seen countless patients with 'normal' TSH who have significant Free T3/T4 imbalances or elevated antibodies indicating autoimmune thyroiditis — conditions that respond beautifully to targeted protocols."
+      },
+      {
+        "slug": "inflammation-silent-driver",
+        "title": "Inflammation: The Silent Driver Behind Every Chronic Disease",
+        "category": "Autoimmune",
+        "excerpt": "Chronic low-grade inflammation connects diabetes, thyroid disease, and autoimmune conditions. Here's how we measure and reverse it.",
+        "date": "2026-02-15",
+        "readTime": "10 min",
+        "content": "Every chronic condition we treat at Nishkriti has one thing in common: inflammation. Type 2 diabetes, hypothyroidism, PCOS, rheumatoid arthritis — they all share an inflammatory foundation.\n\nThe markers most physicians ignore: hsCRP (high-sensitivity C-reactive protein), IL-6, TNF-alpha, and ESR. These aren't exotic tests — they're available at most labs. Yet they're rarely ordered in routine checkups.\n\nOur approach: we don't just measure inflammation — we track it weekly and build protocols that systematically reduce it. Nutrition, targeted supplementation, stress management, and sleep optimization all play a role. The result? Numbers that drop consistently, month over month."
+      },
+      {
+        "slug": "drug-free-living",
+        "title": "The Path to Drug-Free Living",
+        "category": "Reversal",
+        "excerpt": "How physician-supervised protocols can systematically reduce — and sometimes eliminate — chronic disease medications.",
+        "date": "2026-02-01",
+        "readTime": "7 min",
+        "content": "Let's be clear: we never tell patients to stop medications on their own. Every drug reduction at Nishkriti is physician-supervised, biomarker-verified, and documented.\n\nBut the data is compelling. When you address root causes — insulin resistance, chronic inflammation, hormonal imbalance — the need for symptomatic medication often decreases. We've seen metformin doses halved, thyroid medication reduced, and blood pressure medications stepped down.\n\nThe protocol: first, we stabilize with the current medication regime. Then we layer in targeted interventions — nutrition, supplementation, movement, sleep. As biomarkers improve, we work with the patient's physician to cautiously reduce medications. Every step is documented, every decision is data-driven."
+      },
+      {
+        "slug": "biological-age-reversal",
+        "title": "Biological Age vs. Chronological Age: The Longevity Frontier",
+        "category": "Longevity",
+        "excerpt": "Your birth certificate says one thing. Your biology says another. Here's how we measure — and reverse — biological aging.",
+        "date": "2026-01-15",
+        "readTime": "9 min",
+        "content": "Biological age is not your chronological age. It's the age your cells, organs, and systems are actually functioning at. A 45-year-old can have the biology of a 55-year-old — or a 35-year-old. The difference is measurable.\n\nAt Nishkriti, we track biological age through telomere length, GlycanAge, epigenetic clocks, and a composite of metabolic, hormonal, and inflammatory markers. This gives us a real number — not a guess.\n\nThe reversal protocols: targeted peptides, hormonal optimization, inflammation reduction, and metabolic recalibration. We've documented patients reducing their biological age by 5-8 years within 12 months of starting a Renew protocol."
+      },
+      {
+        "slug": "pcos-reversal-protocol",
+        "title": "PCOS Is Not a Life Sentence",
+        "category": "Hormonal",
+        "excerpt": "The standard approach to PCOS is birth control pills and metformin. Here's why that's not enough — and what reversal looks like.",
+        "date": "2026-01-01",
+        "readTime": "7 min",
+        "content": "PCOS affects an estimated 1 in 5 Indian women. The standard treatment? Oral contraceptives to regulate periods and metformin to manage insulin resistance. That's management, not reversal.\n\nAt Nishkriti, we approach PCOS as a metabolic-hormonal condition with an inflammatory component. We track insulin sensitivity, androgen levels, inflammatory markers, and ovarian function simultaneously.\n\nThe protocol addresses root causes: insulin resistance through targeted nutrition and supplementation, inflammation through lifestyle modification, and hormonal imbalance through physician-supervised interventions. The goal isn't to mask symptoms with pills — it's documented reversal of the metabolic dysfunction driving PCOS."
+      }
+    ]
+  },
+  "transformations": {
+    "headline": "Documented Reversals",
+    "subheadline": "Real patients. Real biomarkers. Physician-supervised protocols. Results that speak in numbers.",
+    "disclaimer": "All results shown are from physician-supervised protocols. Individual results vary based on condition severity, protocol adherence, and biological response. All patient data is anonymised and shared with consent.",
+    "stories": [
+      {
+        "id": "metabolic-reversal",
+        "name": "Patient A",
+        "age": 47,
+        "condition": "Type 2 Diabetes",
+        "plan": "Reverse",
+        "duration": "8 months",
+        "summary": "HbA1c dropped from 9.2% to 5.8%. Metformin dose reduced by 75%. Insulin resistance markers normalized.",
+        "biomarkers": [
+          { "name": "HbA1c", "before": "9.2%", "after": "5.8%", "unit": "%" },
+          { "name": "Fasting Insulin", "before": "28.4", "after": "8.2", "unit": "μIU/mL" },
+          { "name": "HOMA-IR", "before": "6.8", "after": "1.9", "unit": "" },
+          { "name": "hsCRP", "before": "4.2", "after": "0.9", "unit": "mg/L" }
+        ]
+      },
+      {
+        "id": "thyroid-optimization",
+        "name": "Patient B",
+        "age": 34,
+        "condition": "Hypothyroidism + PCOS",
+        "plan": "Reverse",
+        "duration": "6 months",
+        "summary": "TSH normalized from 8.4 to 2.1. PCOS markers improved significantly. Thyroid medication reduced.",
+        "biomarkers": [
+          { "name": "TSH", "before": "8.4", "after": "2.1", "unit": "mIU/L" },
+          { "name": "Free T3", "before": "1.8", "after": "3.1", "unit": "pg/mL" },
+          { "name": "Anti-TPO", "before": "340", "after": "85", "unit": "IU/mL" },
+          { "name": "Testosterone", "before": "68", "after": "32", "unit": "ng/dL" }
+        ]
+      },
+      {
+        "id": "autoimmune-suppression",
+        "name": "Patient C",
+        "age": 52,
+        "condition": "Rheumatoid Arthritis",
+        "plan": "Renew",
+        "duration": "10 months",
+        "summary": "RA markers reduced dramatically. Pain scores dropped from 8/10 to 2/10. Medication reduced by 60%.",
+        "biomarkers": [
+          { "name": "RF Factor", "before": "128", "after": "24", "unit": "IU/mL" },
+          { "name": "Anti-CCP", "before": "86", "after": "18", "unit": "U/mL" },
+          { "name": "ESR", "before": "54", "after": "12", "unit": "mm/hr" },
+          { "name": "hsCRP", "before": "6.8", "after": "1.2", "unit": "mg/L" }
+        ]
+      },
+      {
+        "id": "longevity-reversal",
+        "name": "Patient D",
+        "age": 58,
+        "condition": "Biological Age Reversal",
+        "plan": "Renew",
+        "duration": "12 months",
+        "summary": "Biological age reduced from 66 to 52. Comprehensive metabolic and hormonal optimization achieved.",
+        "biomarkers": [
+          { "name": "Biological Age", "before": "66", "after": "52", "unit": "years" },
+          { "name": "IGF-1", "before": "98", "after": "185", "unit": "ng/mL" },
+          { "name": "DHEA-S", "before": "120", "after": "280", "unit": "μg/dL" },
+          { "name": "hsCRP", "before": "3.4", "after": "0.6", "unit": "mg/L" }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Start Your Reversal",
+    "subheadline": "Three fields. One conversation. We'll take it from there.",
+    "topics": [
+      "Deep Dive Consultation",
+      "Diabetes Reversal",
+      "Thyroid Optimization",
+      "PCOS Reversal",
+      "Autoimmune Conditions",
+      "Longevity & Optimization",
+      "Forge (Performance)",
+      "General Inquiry"
+    ]
+  },
+  "forge": {
+    "headline": "Forge",
+    "tagline": "Performance. Precision. Protocol.",
+    "subheadline": "The performance arm of Nishkriti. Built for athletes, executives, and anyone who refuses to accept 'normal' as their ceiling.",
+    "plans": [
+      {
+        "id": "forge-transform",
+        "name": "Transform",
+        "price": "₹9,999",
+        "period": "per month",
+        "description": "Body recomposition and performance foundation.",
+        "features": [
+          "Performance biomarker panel",
+          "Body composition tracking",
+          "Nutrition & supplement protocol",
+          "Training optimization",
+          "Monthly physician review"
+        ]
+      },
+      {
+        "id": "forge-monitor",
+        "name": "Monitor",
+        "price": "₹19,999",
+        "period": "per month",
+        "description": "Continuous performance tracking and optimization.",
+        "features": [
+          "Fortnightly biomarker tracking",
+          "Hormonal optimization",
+          "Recovery protocol",
+          "Sleep architecture analysis",
+          "Specialist access",
+          "Priority support"
+        ]
+      },
+      {
+        "id": "forge-compete",
+        "name": "Compete",
+        "price": "₹29,999",
+        "period": "per month",
+        "description": "Competition-grade protocols for peak human performance.",
+        "features": [
+          "Weekly biomarker monitoring",
+          "Peptide & performance protocols",
+          "Full specialist collective",
+          "Competition prep support",
+          "24/7 physician access",
+          "Custom compound formulations"
+        ]
+      }
+    ]
+  }
+}
