@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* ── Brand Colors ── */
+  --color-deep: #091C17;
+  --color-forest: #0E2E25;
+  --color-canopy: #143D33;
+  --color-emerald: #1B6B54;
+  --color-meridian: #1D8E6E;
+  --color-teal: #22B88A;
+  --color-spring: #3EDBA5;
+  --color-mint: #7AECC6;
+  --color-glow: #B0F5DC;
+  --color-cream: #F5F0E8;
+  --color-sand: #E8DFD0;
+  --color-champagne: #D4A574;
+  --color-rose: #C47A6E;
+  --color-maroon: #6B1D1D;
+
+  /* ── Semantic Colors ── */
+  --color-background: #020604;
+  --color-foreground: #F5F0E8;
+  --color-ink: rgba(245, 240, 232, 0.78);
+  --color-ink-muted: rgba(245, 240, 232, 0.42);
+  --color-ink-faint: rgba(245, 240, 232, 0.14);
+  --color-border: rgba(62, 219, 165, 0.07);
+  --color-border-hover: rgba(62, 219, 165, 0.18);
+
+  /* ── Fonts ── */
+  --font-display: var(--font-lora);
+  --font-sans: var(--font-dm-sans);
+  --font-mono: var(--font-dm-mono);
+  --font-devanagari: var(--font-noto-serif-devanagari);
+}
+
+/* ── Base ── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ── Selection ── */
+::selection {
+  background: rgba(62, 219, 165, 0.2);
+  color: #fff;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #020604;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(62, 219, 165, 0.15);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(62, 219, 165, 0.3);
+}
+
+/* ── ECG Pulse Animation ── */
+@keyframes ecg-draw {
+  0% { stroke-dashoffset: 220; opacity: 0; }
+  10% { opacity: 0.8; }
+  50% { stroke-dashoffset: 0; opacity: 0.8; }
+  80% { opacity: 0; }
+  100% { stroke-dashoffset: -220; opacity: 0; }
+}
+
+.ecg-pulse {
+  stroke-dasharray: 220;
+  stroke-dashoffset: 220;
+  animation: ecg-draw 3.5s ease-in-out infinite;
+}
+
+/* ── Ambient Orb Animations ── */
+@keyframes orb-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(30px, -20px) scale(1.05); }
+  66% { transform: translate(-20px, 15px) scale(0.95); }
+}
+
+/* ── Marquee ── */
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 30s linear infinite;
+}
+
+/* ── Grow Younger Watermark Drift ── */
+@keyframes watermark-drift {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(40px, -20px); }
+}
